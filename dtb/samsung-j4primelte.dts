@@ -1,3 +1,13 @@
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * Samsung's device tree for the Galaxy J4+, revision 06, converted back to text
+ * from the compiled one in the stock firmware. Samsung publishes the source with
+ * its kernel, as
+ * arch/arm/boot/dts/samsung/msm8917/msm8917-sec-j4primelte-sea-open-r06.dts
+ *
+ * Copyright (c) 2015-2016, The Linux Foundation. All rights reserved.
+ * Copyright (c) Samsung Electronics Co., Ltd.
+ */
 /dts-v1/;
 
 / {
